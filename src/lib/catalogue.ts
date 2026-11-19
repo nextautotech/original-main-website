@@ -59,17 +59,22 @@ export const integrations = [
 // These are discovery entries, not claims of live one-click connections.
 export const leadIntegrations = [
  {slug:'facebook-lead-ads',name:'Meta Ads',category:'Lead Generation',description:'Capture leads directly from Meta Ads.',visual:'meta',documentation:'https://developers.facebook.com/docs/marketing-api/guides/lead-ads/'},
+ {slug:'99acres',name:'99acres',category:'Property Enquiry Sources',description:'Explore lead workflows for enquiries received through 99acres.',visual:'propertyportal',documentation:undefined},
+ {slug:'magicbricks',name:'MagicBricks',category:'Property Enquiry Sources',description:'Explore lead workflows for enquiries received through MagicBricks.',visual:'propertyportal',documentation:undefined},
+ {slug:'housing-com',name:'Housing.com',category:'Property Enquiry Sources',description:'Explore lead workflows for enquiries received through Housing.com.',visual:'propertyportal',documentation:undefined},
+ {slug:'square-yards',name:'Square Yards',category:'Property Enquiry Sources',description:'Explore lead workflows for enquiries received through Square Yards.',visual:'propertyportal',documentation:undefined},
  {slug:'webhook',name:'Webhook',category:'Data Capture',description:'Receive leads and business data through custom webhook connections.',visual:'webhook',documentation:undefined},
  {slug:'google-forms',name:'Google Forms',category:'Forms & Surveys',description:'Sync form submissions and capture leads from Google Forms.',visual:'googleforms',documentation:'https://developers.google.com/workspace/forms/api/guides'},
  {slug:'jotform',name:'Jotform',category:'Forms & Surveys',description:'Capture and organize leads from Jotform submissions.',visual:'jotform',documentation:'https://api.jotform.com/docs/'},
  {slug:'typeform',name:'Typeform',category:'Forms & Surveys',description:'Connect Typeform responses to your business workflows.',visual:'typeform',documentation:'https://www.typeform.com/developers/'},
  {slug:'zoho-crm',name:'Zoho CRM',category:'CRM & Sales',description:'Sync leads and customer information with Zoho CRM.',visual:'zoho',documentation:'https://www.zoho.com/crm/developer/docs/api/v8/'},
  {slug:'hubspot-crm',name:'HubSpot CRM',category:'CRM & Sales',description:'Connect lead data with HubSpot CRM for centralized lead management.',visual:'hubspot',documentation:'https://developers.hubspot.com/docs/api/overview'},
- {slug:'indiamart',name:'IndiaMART',category:'Lead Generation',description:'Capture and organize enquiries received through IndiaMART.',visual:'indiamart',documentation:undefined},
+
  {slug:'contact-form-7',name:'Contact Form 7',category:'Forms & Surveys',description:'Capture website enquiries from WordPress Contact Form 7.',visual:'contactform',documentation:'https://contactform7.com/docs/'},
  {slug:'call-history-connect',name:'Call History Connect',category:'Data Capture',description:'Import supported lead information from call history.',visual:'calls',documentation:undefined},
  {slug:'contact-book',name:'Contact Book',category:'Business Tools',description:'Import contacts from your phone contact book.',visual:'contacts',documentation:undefined},
  {slug:'ocr-app',name:'OCR App',category:'Business Tools',description:'Extract lead information from supported images and documents using OCR.',visual:'ocr',documentation:undefined},
 ] as const;
+
 
 
