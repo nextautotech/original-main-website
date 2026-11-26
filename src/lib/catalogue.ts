@@ -7,6 +7,7 @@ import commerce from '@/assets/commerce.jpg';
 import reviews from '@/assets/reviews.jpg';
 import tally from '@/assets/tally.jpg';
 import shopify from '@/assets/shopify.jpg';
+import formBuilder from '@/assets/services-workflows.jpg';
 import realEstate from '@/assets/real-estate.jpg';
 import education from '@/assets/education.jpg';
 import manufacturing from '@/assets/manufacturing.jpg';
@@ -33,6 +34,8 @@ export const services = [
   { slug: 'ai-google-reviews', name: 'AI Google Reviews', tagline: 'Make leaving a review a 2-click action, not a chore', description: 'Make it easier for happy customers to share their experience and help your business earn more meaningful feedback.', image: reviews, brand: 'google', industries: ['Real Estate','Healthcare','Education','D2C / Shopify'], features: [['AI-Suggested Reviews','Give customers ready-to-use review suggestions instantly.'],['One-Tap Select & Publish','Customers pick a suggestion and move straight to your Google listing.'],['Higher Completion Rate','Remove the writing effort that causes customers to abandon reviews.']] },
   { slug: 'tally-accounting-automation', name: 'Tally Accounting Automation', tagline: 'Faster collections, zero manual voucher sharing', description: 'Bring accounting updates into the conversations your customers already use, reducing manual chasing and repeated requests.', image: tally, brand: 'tally', industries: ['Manufacturing','D2C / Shopify','Real Estate','Education'], features: [['Purchase/Sale Voucher Delivery','Send vouchers on WhatsApp as soon as they are recorded in Tally.'],['Payment Reminders','Automatically remind customers about pending payments.'],['Ledger Statement on Demand','Give customers instant access to their ledger statement on WhatsApp.'],['Payment Receipts','Deliver receipts immediately after payment for cleaner shared records.']] },
   { slug: 'shopify-store-automation', name: 'Shopify Store Automation', tagline: 'Keep customers informed and bring them back to buy again', description: 'Connect your Shopify store with WhatsApp to give buyers timely order updates and re-engage them with relevant campaigns.', image: shopify, brand: 'shopify', industries: ['D2C / Shopify'], features: [['Order Notifications','Confirm orders instantly on WhatsApp and build buyer confidence.'],['Shipping & Delivery Updates','Send automatic updates at every stage and reduce order-status questions.'],['COD Confirmations','Confirm cash-on-delivery orders to reduce fake orders and RTO losses.'],['Abandoned Checkout Reminders','Bring customers back to carts they left behind.'],['New Launch Campaigns','Notify customers instantly when products or collections launch.'],['Order-History-Based Campaigns','Send more relevant offers based on what customers actually bought.']] },
+  { slug: 'ai-store', name: 'AI Store', tagline: 'An AI-powered storefront built around your customers', description: 'Create a digital storefront that helps customers discover products and continue their buying journey through connected conversations.', image: commerce, brand: 'ai-store', industries: ['D2C / Shopify'], features: [['AI-Guided Product Discovery','Help shoppers find relevant products through natural questions and recommendations.'],['Product Catalogue Showcase','Present products in a clear, easy-to-browse storefront.'],['Customer Conversation Handoff','Connect product enquiries with a helpful follow-up journey.']] },
+  { slug: 'form-builder', name: 'Form Builder', tagline: 'Build forms that turn submissions into customer conversations', description: 'Create forms to collect customer details, enquiries, bookings or orders, then connect submissions with your follow-up workflow.', image: formBuilder, brand: 'form-builder', industries: industries.map(i => i.name), features: [['Custom Form Fields','Collect the information your business needs.'],['Lead & Enquiry Capture','Organize submissions so your team can respond efficiently.'],['Follow-Up Workflows','Connect form submissions to timely customer follow-ups.']] },
 ] as const;
 
 export const industrySlugs = ['real-estate','education','manufacturing','d2c-ecommerce','healthcare','software-saas'] as const;
@@ -75,6 +78,7 @@ export const leadIntegrations = [
  {slug:'contact-book',name:'Contact Book',category:'Business Tools',description:'Import contacts from your phone contact book.',visual:'contacts',documentation:undefined},
  {slug:'ocr-app',name:'OCR App',category:'Business Tools',description:'Extract lead information from supported images and documents using OCR.',visual:'ocr',documentation:undefined},
 ] as const;
+
 
 
 

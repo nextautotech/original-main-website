@@ -355,3 +355,6 @@ h1 em,h2 em { font-style:normal; background:var(--gradient-action); color:transp
 .faq-list details p { padding:0 16px 0 36px; }
 @media (hover:hover) and (pointer:fine) { .faq-list details:hover { background:var(--surface-blue); } .faq-list details:hover summary { color:var(--royal); } }
 @media (prefers-reduced-motion:reduce) { .faq-list details,.faq-list summary,.faq-list summary::before { transition:none; } }
+
+.brand-ai-store { color:var(--royal); }
+.brand-form-builder { color:var(--teal); }

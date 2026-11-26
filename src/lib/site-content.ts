@@ -14,7 +14,7 @@ export const features = [
 ] as const;
 export const faqs = [
  ['What is Next Autotech?','Next Autotech helps businesses connect customer communication and operational workflows across supported channels and tools.'],
- ['What services does Next Autotech offer?','Our services cover WhatsApp Business API, Instagram, Messenger, calendar bookings, RCS, WhatsApp commerce, Google reviews, Tally and Shopify automation.'],
+ ['What services does Next Autotech offer?','Our services cover WhatsApp Business API, Instagram, Messenger, calendar bookings, RCS, WhatsApp commerce, Google reviews, Tally, Shopify, AI Store and Form Builder.'],
  ['How does WhatsApp Business API automation work?','Approved messaging, chatbots and workflows help your team handle enquiries, updates and follow-ups through WhatsApp. The setup depends on your business needs and platform approvals.'],
  ['Can I automate Instagram and Facebook Messenger?','Yes. We offer separate automation services for Instagram DMs and Facebook Messenger conversations. Available actions depend on platform permissions.'],
  ['Can Next Autotech help manage customer leads?','Yes. Connected workflows can capture enquiries and help your team organize and follow up with leads.'],
@@ -23,3 +23,4 @@ export const faqs = [
  ['How can I book a demo?','Send an enquiry through our Contact Us page, and the team can discuss a demo with you.'],
  ['How can I contact the Next Autotech team?','Use the contact form, email admin@nextautotech.in or call 63786 10058.'],
 ] as const;
+
